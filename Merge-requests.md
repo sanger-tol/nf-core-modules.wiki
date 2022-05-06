@@ -33,7 +33,7 @@ git push -u origin <software_tool>
 
 ![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
 
-7. The review process is a back and forth collaborative exercise. Once complete your PR is merged and the issue is closed.
+7. The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
 
 ***
 
