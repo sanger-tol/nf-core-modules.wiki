@@ -35,8 +35,6 @@ git push -u origin <software_tool>
 
 7. The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
 
-***
-
 8. Create an issue for a new module in [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
 
 9. Create a new PR for `nf-core/modules`
