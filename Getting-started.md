@@ -13,7 +13,7 @@ git clone git@github.com:sanger-tol/nf-core-modules.git
 3. Create a branch
 ```
 cd nf-core-modules
-git checkout -b <software_tool>
+git checkout -b <software_tool> nf-core_master
 # <software_tool> can be samtools_view or picard_fastqToSam. Please don't make up names. If you are not clear, please ask.
 ```
 
