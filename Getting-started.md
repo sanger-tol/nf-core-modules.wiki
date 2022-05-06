@@ -20,7 +20,7 @@ git checkout -b <software_tool> nf-core_master
 ```
 conda activate /software/treeoflife/miniconda3/envs/nf-core_dev
 nf-core modules create <software/tool> --dir . --author @github-username --label process_medium --meta
-# <software/tool> can be `samtools/view` or `longranger/align`. If there is no nesting then just the <tool> name, like `fastqc`. If you are not clear, please ask.
+# <software/tool> can be `samtools/view` or `longranger/align`. If there is no nesting, then just the <tool> name, like `fastqc`. If you are not clear, please ask.
 ```
 
 5. Happy Coding 👩‍💻
