@@ -47,6 +47,6 @@ git push -u origin <software_tool>
 - Click on "Create pull request"
 - Fill out the template. Please check all boxes that apply and fill in `Closes #XXX`.
 
-10. Going through the PR review in `nf-core` is personal choice. But creating the PR in `nf-core/modules` ensures you get the credit if this module is further developed. And also allows us to contribute to a community that helps us out.
+10. Going through the PR review in `nf-core` is a personal choice. But creating the PR in `nf-core/modules` ensures you get the credit if this module is further developed. And also allows us to contribute to a community that helps us out.
 
 11. For any questions, concerns or issues, please message either Matthieu (mm49) or Priyanka (ps22). Happy Coding 👩‍💻  
