@@ -21,10 +21,30 @@ git commit -m "Adding module for <software/tool>. Closes #<issue_number>.
 
 5. Push changes
 ```
-git push -u origin <branch_name>
+git push -u origin <software_tool>
 ```
 
 6. Create PR
 - Go to https://github.com/sanger-tol/nf-core-modules
-- 
- 
+- Set base to `sanger-tol/nf-core-modules:main`
+- Set compare to `sanger-tol/nf-core-modules:<software_tool`
+- Click on "Create pull request"
+- Fill out the template. Please check all boxes that apply in helps with the review. Fill in `Closes #XXX`, it helps with automation.
+
+![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
+
+7. The review process is a back and forth collaborative exercise. Once complete your PR is merged and the issue is closed.
+
+8. Create an issue for a new module in [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
+
+9. Create a new PR for `nf-core/modules`
+- Go to https://github.com/nf-core/modules/compare
+- Click `compare across forks`
+- Set base to `nf-core/modules:master`
+- Set compare to `sanger-tol/nf-core-modules:<software_tool`
+- Click on "Create pull request"
+- Fill out the template. Please check all boxes that apply in helps with the review. Fill in `Closes #XXX`, it helps with automation.
+
+10. Going through the PR review in `nf-core` is personal choice. But creating the PR in `nf-core/modules` ensures you get the credit if this module is further developed. And also allows us to contribute to a community that helps us out.
+
+11. For any questions, concerns or issues, please message either Matthieu (mm49) or Priyanka (ps22). Happy Coding 👩‍💻  
