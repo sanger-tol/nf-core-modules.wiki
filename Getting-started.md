@@ -1,5 +1,3 @@
-# Setting up Git repository
-
 1. Let us know what you want to work on
 - Check the module does not exist in [nf-core modules](https://github.com/nf-core/modules/tree/master/modules)
 - Check there is no [pull request](https://github.com/nf-core/modules/pulls) or [issue](https://github.com/nf-core/modules/issues) open for the module.
