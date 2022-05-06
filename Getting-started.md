@@ -21,6 +21,9 @@ git checkout -b <software_tool>
 4. Create a module template
 ```
 conda activate /software/treeoflife/miniconda3/envs/nf-core_dev
-nf-core modules create --dir . --author @github-username --label process_medium --meta --conda-name <conda_package_name> --conda-package-version <conda_package_version>
+nf-core modules create --dir . --author @github-username --label process_medium --meta
 ```
 
+5. Happy Coding 👩‍💻
+- Writing modules: https://nf-co.re/docs/contributing/modules
+- Learning resources: https://www.nextflow.io/blog/2022/learn-nextflow-in-2022.html.
