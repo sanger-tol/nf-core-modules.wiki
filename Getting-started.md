@@ -5,12 +5,12 @@
 
 ![New module issue](https://user-images.githubusercontent.com/86618929/167104879-d708b670-7d6f-4392-a5c8-b5a72eaa8787.png)
 
-2. Clone the `sanger-tol/nf-core-modules` repo
+2. Clone
 ```
 git clone git@github.com:sanger-tol/nf-core-modules.git
 ```
 
-3. Create a branch in this repo
+3. Create a branch
 ```
 cd nf-core-modules
 git checkout -b <software_tool>
