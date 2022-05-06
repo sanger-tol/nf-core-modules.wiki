@@ -29,7 +29,7 @@ git push -u origin <software_tool>
 - Set base to `sanger-tol/nf-core-modules:main`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
 - Click on "Create pull request"
-- Fill out the template. Please check all boxes that apply in helps with the review. Fill in `Closes #XXX`, it helps with automation.
+- Fill out the template. Please check all boxes that apply, it helps with the review. Fill in `Closes #XXX`, it helps with automation.
 
 ![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
 
@@ -43,7 +43,7 @@ git push -u origin <software_tool>
 - Set base to `nf-core/modules:master`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
 - Click on "Create pull request"
-- Fill out the template. Please check all boxes that apply in helps with the review. Fill in `Closes #XXX`, it helps with automation.
+- Fill out the template. Please check all boxes that apply, it helps with the review. Fill in `Closes #XXX`, it helps with automation.
 
 10. Going through the PR review in `nf-core` is personal choice. But creating the PR in `nf-core/modules` ensures you get the credit if this module is further developed. And also allows us to contribute to a community that helps us out.
 
