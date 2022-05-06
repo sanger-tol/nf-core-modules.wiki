@@ -26,7 +26,7 @@ git push -u origin <software_tool>
 
 6. Create PR
 - Go to https://github.com/sanger-tol/nf-core-modules
-- Set base to `sanger-tol/nf-core-modules:main`
+- Set base branch to `sanger-tol/nf-core-modules:main`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
 - Click on "Create pull request"
 - Fill out the template. Please check all boxes that apply, it helps with the review. Fill in `Closes #XXX`, it helps with automation.
@@ -40,7 +40,7 @@ git push -u origin <software_tool>
 9. Create a new PR for `nf-core/modules`
 - Go to https://github.com/nf-core/modules/compare
 - Click `compare across forks`
-- Set base to `nf-core/modules:master`
+- Set base branch to `nf-core/modules:master`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
 - Click on "Create pull request"
 - Fill out the template. Please check all boxes that apply, it helps with the review. Fill in `Closes #XXX`, it helps with automation.
