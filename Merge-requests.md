@@ -29,7 +29,7 @@ git push -u origin <software_tool>
 ```
 
 6. **Create a pull-request (PR)**
-- Go to https://github.com/sanger-tol/nf-core-modules
+- Go to https://github.com/sanger-tol/nf-core-modules/compare
 - Set base branch to `sanger-tol/nf-core-modules:main`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
 - Click on "Create pull request"
