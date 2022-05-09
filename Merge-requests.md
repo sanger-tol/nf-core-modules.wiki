@@ -1,30 +1,32 @@
-1. Linting
+(make sure you're in the `nf-core-modules` directory before running any of these commands !)
+
+1. **Linting**
 ```
 nf-core modules lint <software/tool> --dir .
 ```
 Repeat the above command till you have all errors resolved.
 
-2. Testing
+2. **Testing**
 ```
 TMPDIR=~ PROFILE=singularity pytest --tag <software/tool> --symlink --keep-workflow-wd --git-aware
 ```
 
-3. Staging
+3. **Staging**
 ```
 git add ./modules/<software_tool> ./tests/modules/<software_tool> ./tests/config/pytest_modules.yml
 ```
 
-4. Commit changes
+4. **Commit changes**
 ```
-git commit -m "Adding module for <software/tool>. Closes #<issue_number>.
+git commit -m "Adding module for <software/tool>. Closes #<issue_number>."
 ```
 
-5. Push changes
+5. **Push changes**
 ```
 git push -u origin <software_tool>
 ```
 
-6. Create PR
+6. **Create a pull-request**
 - Go to https://github.com/sanger-tol/nf-core-modules
 - Set base branch to `sanger-tol/nf-core-modules:main`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
@@ -33,7 +35,9 @@ git push -u origin <software_tool>
 
 ![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
 
-7. The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
+7. **Review**
+
+The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
 
 8. Create an issue for a new module in [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
 
