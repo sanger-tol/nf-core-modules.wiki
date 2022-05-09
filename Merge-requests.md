@@ -1,6 +1,7 @@
-> For any questions, concerns or issues, please message either Matthieu (mm49) or Priyanka (ps22). Happy Coding 👩‍💻  
+Before making a pull request, make sure your module adheres to [nf-core's new module guidelines](https://nf-co.re/docs/contributing/modules#new-module-guidelines-and-pr-review-checklist) which we follow too.
+For any questions, concerns or issues, please message either Matthieu (mm49) or Priyanka (ps22).
 
-Prerequisite: Make sure you're in the `nf-core-modules` directory before running any of these commands !
+:warning:  All commands below assume you're in the `nf-core-modules` directory
 
 1. **Linting**
 ```
