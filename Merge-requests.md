@@ -49,7 +49,7 @@ It's also the way of contributing to a community that helps us out by providing 
 
 8. **Create an issue for a new module**
 
-Go to [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
+(if you haven't done so already) by going to [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
 
 9. **Create a new PR for `nf-core/modules`**
 - Go to https://github.com/nf-core/modules/compare
