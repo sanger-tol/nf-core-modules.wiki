@@ -55,8 +55,13 @@ Go to [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignee
 - Click `compare across forks`
 - Set base branch to `nf-core/modules:master`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
-- Click on "Create pull request"
+- Click on the arrow next to "Create pull request" and select "Create draft pull request"
+
+  <img width="341" alt="Screenshot 2022-05-09 at 12 33 37" src="https://user-images.githubusercontent.com/623458/167401605-7f3199dc-974d-4f34-b5a9-f786c6d00e7e.png">
+
 - Fill out the template. Please check all boxes that apply and fill in `Closes #XXX`.
 
 10. **Review**
+
+
 
