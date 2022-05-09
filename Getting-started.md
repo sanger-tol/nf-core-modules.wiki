@@ -26,6 +26,7 @@ git checkout -b <software_tool> origin/nf-core_master
 
 4. **Create a module template**
 ```
+cd nf-core-modules    # if not in there yet
 conda activate /software/treeoflife/miniconda3/envs/nf-core_dev
 nf-core modules create <software/tool> --dir . --author @github-username --label process_medium --meta
 ```
