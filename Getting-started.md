@@ -13,7 +13,7 @@ git clone git@github.com:sanger-tol/nf-core-modules.git
 3. Create a branch
 ```
 cd nf-core-modules
-git checkout -b <software_tool> nf-core_master
+git checkout -b <software_tool> origin/nf-core_master
 ```
 
 4. Create a module template
