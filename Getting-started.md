@@ -1,7 +1,7 @@
 1. **Let us know what you want to work on**
 - Check the module does not exist in [nf-core or sanger-tol](https://github.com/sanger-tol/nf-core-modules/tree/main/modules)
 - Check there is no [pull request](https://github.com/nf-core/modules/pulls) or [issue](https://github.com/nf-core/modules/issues) open for the module.
-- Now you are ready to get started. Create an [issue for a new module](https://github.com/sanger-tol/nf-core-modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
+- Now you are ready to get started. Create an [issue for a new module](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
 
 ![New module issue](https://user-images.githubusercontent.com/86618929/167104879-d708b670-7d6f-4392-a5c8-b5a72eaa8787.png)
 
