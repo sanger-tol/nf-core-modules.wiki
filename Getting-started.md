@@ -25,7 +25,8 @@ git checkout -b <software_tool> origin/nf-core_master
 ```
 
 4. **Create a module template**
-</br> ℹ️ You will need a Conda environment with [Nextflow](https://www.nextflow.io/), [nf-core/tools](https://github.com/nf-core/tools#installation) and [pytest](https://pytest-workflow.readthedocs.io/en/stable/) ([Singularity](https://ssg-confluence.internal.sanger.ac.uk/display/FARM/Singularity) is added to PATH separately). See [Shared Conda environments in Tree of Life](https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Shared+Conda+environments+in+Tree+of+Life) for instructions on how to use the central one or create yours.
+</br>
+ℹ️ You will need a Conda environment with [Nextflow](https://www.nextflow.io/), [nf-core/tools](https://github.com/nf-core/tools#installation) and [pytest](https://pytest-workflow.readthedocs.io/en/stable/) ([Singularity](https://ssg-confluence.internal.sanger.ac.uk/display/FARM/Singularity) is added to PATH separately). See [Shared Conda environments in Tree of Life](https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Shared+Conda+environments+in+Tree+of+Life) for instructions on how to use the central one or create yours.
 ```
 cd nf-core-modules    # if not in there yet
 conda activate /software/treeoflife/miniconda3/envs/nf-core_dev
