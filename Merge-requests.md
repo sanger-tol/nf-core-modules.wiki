@@ -38,6 +38,12 @@ git push -u origin <software_tool>
 
 ![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
 
+If the automated tests that run on GitHub fail, take a look at the log, e.g. https://github.com/nf-core/modules/runs/5019288773?check_suite_focus=true#step:11:3. In this case it says that the output is not what was expected. 
+-> img 1
+
+Click on the "Summary" link in the top left, and then notice the artifact named "logs-conda" in image below. This is an archive of the working and output directories of the job. You can download it and inspect the output.
+-> img 2
+
 7. **Internal review**
 
 The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
