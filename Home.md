@@ -17,6 +17,9 @@ main is kept in sync with master@nf-core/modules thanks to a git merge  that run
 - Merge Requests: https://github.com/sanger-tol/nf-core-modules/wiki/Merge-requests
 
 
+### Resources
+- Support & Documentation: https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Nextflow+support+and+documentation
+
 ### Contact Us
 
 - Email: tol-it AT Sanger
