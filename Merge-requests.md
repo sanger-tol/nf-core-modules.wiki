@@ -38,13 +38,14 @@ git push -u origin <software_tool>
 
 ![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
 
-If the automated tests that run on GitHub fail, take a look at the log, e.g. https://github.com/nf-core/modules/runs/5019288773?check_suite_focus=true#step:11:3. In this case it says that the output is not what was expected. 
+⚠️ If the automated tests that run on GitHub fail, take a look at the log, e.g. https://github.com/nf-core/modules/runs/5019288773?check_suite_focus=true#step:11:3. In this case it says that the output is not what was expected. 
 
 <img width="400" alt="CI Testing 1" src="https://user-images.githubusercontent.com/86618929/168834010-ae8b4f3e-98c3-401e-85fd-2b8a4178afc1.png">
 
 Click on the "Summary" link in the top left, and then notice the artifact named "logs-conda" in image below. This is an archive of the working and output directories of the job. You can download it and inspect the output.
 
 <img width="400" alt="CI Testing 2" src="https://user-images.githubusercontent.com/86618929/168834095-d211b5f1-4cb0-450b-92d6-b2cae3e5d83c.png">
+
 
 7. **Internal review**
 
