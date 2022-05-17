@@ -12,5 +12,14 @@ main is kept in sync with master@nf-core/modules thanks to a git merge  that run
 
 ### Contributing
 
+- Decision Tree: https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Decision+trees+for+software+and+pipelines
 - Getting Started: https://github.com/sanger-tol/nf-core-modules/wiki/Getting-started
 - Merge Requests: https://github.com/sanger-tol/nf-core-modules/wiki/Merge-requests
+
+
+### Contact Us
+
+- Email: tol-it AT sanger.ac.uk
+- Slack: [#pipelines](https://sangertreeoflife.slack.com/archives/C02V3F79EMC)
+- DM: Priyanka (ps22) or Matthieu (mm49)
+
