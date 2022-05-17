@@ -1,16 +1,16 @@
-# Repository organisation
+## Repository organisation
 
 The main branch of our repository is called main , following the new GitHub convention, as opposite to master in nf-core/modules.
 main is kept in sync with master@nf-core/modules thanks to a git merge  that runs every night. Therefore, you only need to consider this repository for your work, not the nf-core one.
 
-# Access
+## Access
 
 - The repository is public: everyone has read access
 - Only Informatics Infrastructure can push to the main branch (and therefore merge pull-requests)
     - 💡 This will likely change to a set of vetted Nextflow reviewers
 - ToLA and Informatics Infrastructure have write access to the rest of the repository
 
-# Contributing
+## Contributing
 
 - Getting Started: https://github.com/sanger-tol/nf-core-modules/wiki/Getting-started
 - Merge Requests: https://github.com/sanger-tol/nf-core-modules/wiki/Merge-requests
