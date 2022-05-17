@@ -1,5 +1,3 @@
-Welcome to the nf-core-modules wiki!
-
 # Repository organisation
 
 The main branch of our repository is called main , following the new GitHub convention, as opposite to master in nf-core/modules.
