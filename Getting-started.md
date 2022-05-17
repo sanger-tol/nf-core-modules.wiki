@@ -37,4 +37,4 @@ nf-core modules create <software/tool> --dir . --author @github-username --label
 
 5. **Happy Coding** 👩‍💻
 - Writing modules: https://nf-co.re/docs/contributing/modules
-- Learning resources: https://www.nextflow.io/blog/2022/learn-nextflow-in-2022.html.
+- Learning resources: https://www.nextflow.io/blog/2022/learn-nextflow-in-2022.html
