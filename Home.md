@@ -19,7 +19,6 @@ main is kept in sync with master@nf-core/modules thanks to a git merge  that run
 
 ### Contact Us
 
-- Email: tol-it AT sanger.ac.uk
-- Slack: [#pipelines](https://sangertreeoflife.slack.com/archives/C02V3F79EMC)
+- Email: tol-it AT Sanger
+- Slack: SangerTreeofLife [#pipelines](https://sangertreeoflife.slack.com/archives/C02V3F79EMC)
 - DM: Priyanka (ps22) or Matthieu (mm49)
-
