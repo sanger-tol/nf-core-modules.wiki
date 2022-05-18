@@ -1,35 +1,39 @@
+### Getting your module ready
+
 Before making a pull request, make sure your module adheres to [nf-core's new module guidelines](https://nf-co.re/docs/contributing/modules#new-module-guidelines-and-pr-review-checklist) which we follow too.
 For any questions, concerns or issues, please message either Matthieu (mm49) or Priyanka (ps22).
 
 :warning:  All commands below assume you're in the `nf-core-modules` directory
 
-1. **Linting**
+**Linting**
 ```
 nf-core modules lint <software/tool> --dir .
 ```
 Repeat the above command till you have all errors resolved.
 
-2. **Testing**
+**Testing**
 ```
 TMPDIR=~ PROFILE=singularity pytest --tag <software/tool> --symlink --keep-workflow-wd --git-aware
 ```
 
-3. **Staging**
+### Submitting your PR
+
+**Staging**
 ```
 git add ./modules/<software_tool> ./tests/modules/<software_tool> ./tests/config/pytest_modules.yml
 ```
 
-4. **Commit changes**
+**Commit changes**
 ```
 git commit -m "Adding module for <software/tool>. Closes #<issue_number>."
 ```
 
-5. **Push changes**
+**Push changes**
 ```
 git push -u origin <software_tool>
 ```
 
-6. **Create a pull-request (PR)**
+**Create a pull-request (PR)**
 - Go to https://github.com/sanger-tol/nf-core-modules/compare
 - Set base branch to `sanger-tol/nf-core-modules:main`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
@@ -47,20 +51,22 @@ Click on the "Summary" link in the top left, and then notice the artifact named 
 <img width="400" alt="CI Testing 2" src="https://user-images.githubusercontent.com/86618929/168834095-d211b5f1-4cb0-450b-92d6-b2cae3e5d83c.png">
 
 
-7. **Internal review**
+**Internal review**
 
 The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
 
 
 ***
+### Submitting your nf-core PR
+
 Going through the PR review in `nf-core` is a personal choice. But creating the PR in `nf-core/modules` (1) ensures you get the credit if this module is further developed, and (2) helps ensuring that the module that ends up in `nf-core` is aligned to ours (e.g. input and output names).
 It's also the way of contributing to a community that helps us out by providing tooling and modules.
 
-8. **Create an issue for a new module**
+**Create an issue for a new module**
 
 (if you haven't done so already) by going to [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
 
-9. **Create a new PR for `nf-core/modules`**
+**Create a new PR for `nf-core/modules`**
 - Go to https://github.com/nf-core/modules/compare
 - Click `compare across forks`
 - Set base branch to `nf-core/modules:master`
@@ -71,7 +77,7 @@ It's also the way of contributing to a community that helps us out by providing 
 
 - Fill out the template. Please check all boxes that apply and fill in `Closes #XXX`.
 
-10. **Review**
+**Review**
 
 
 
