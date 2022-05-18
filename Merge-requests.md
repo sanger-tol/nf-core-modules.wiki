@@ -5,7 +5,7 @@ For any questions, concerns or issues, please message either Matthieu (mm49) or 
 
 :warning:  All commands below assume you're in the `nf-core-modules` directory
 
-#### Linting
+**Linting**
 
 ```bash
 nf-core modules lint <software/tool> --dir .
@@ -13,7 +13,7 @@ nf-core modules lint <software/tool> --dir .
 
 Repeat the above command till you have all errors resolved.
 
-#### Testing
+**Testing**
 
 ```bash
 TMPDIR=~ PROFILE=singularity pytest --tag <software/tool> --symlink --keep-workflow-wd --git-aware
@@ -21,27 +21,27 @@ TMPDIR=~ PROFILE=singularity pytest --tag <software/tool> --symlink --keep-workf
 
 ### Submitting your PR
 
-#### Staging
+**Staging**
 
 ```bash
 git add ./modules/<software_tool> ./tests/modules/<software_tool> ./tests/config/pytest_modules.yml
 ```
 
-#### Commit changes
+**Commit changes**
 
 ```bash
 git commit -m "Adding module for <software/tool>. Closes #<issue_number>."
 ```
 
-#### Push changes
+**Push changes**
 
 ```bash
 git push -u origin <software_tool>
 ```
 
-#### Create a pull-request (PR)
+**Create a pull-request (PR)**
 
-- Go to https://github.com/sanger-tol/nf-core-modules/compare
+- Go to <https://github.com/sanger-tol/nf-core-modules/compare>
 - Set base branch to `sanger-tol/nf-core-modules:main`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
 - Click on "Create pull request"
@@ -49,7 +49,7 @@ git push -u origin <software_tool>
 
 ![Comparing changes](https://user-images.githubusercontent.com/86618929/167137145-f4a172ad-31ee-4752-8e45-531e994c86f2.png)
 
-:warning: If the automated tests that run on GitHub fail, take a look at the log, e.g. https://github.com/nf-core/modules/runs/5019288773?check_suite_focus=true#step:11:3. In this case it says that the output is not what was expected. 
+:warning: If the automated tests that run on GitHub fail, take a look at the log, e.g. <https://github.com/nf-core/modules/runs/5019288773?check_suite_focus=true#step:11:3>. In this case it says that the output is not what was expected.
 
 <img width="400" alt="CI Testing 1" src="https://user-images.githubusercontent.com/86618929/168834010-ae8b4f3e-98c3-401e-85fd-2b8a4178afc1.png">
 
@@ -62,6 +62,7 @@ Click on the "Summary" link in the top left, and then notice the artifact named 
 The review process is a back and forth collaborative exercise. Once complete, your PR is merged and the issue is closed.
 
 ***
+
 ### Submitting your nf-core PR
 
 Going through the PR review in `nf-core` is a personal choice. But creating the PR in `nf-core/modules` (1) ensures you get the credit if this module is further developed, and (2) helps ensuring that the module that ends up in `nf-core` is aligned to ours (e.g. input and output names).
@@ -72,7 +73,8 @@ It's also the way of contributing to a community that helps us out by providing 
 (if you haven't done so already) by going to [`nf-core/modules`](https://github.com/nf-core/modules/issues/new?assignees=&labels=new+module&template=new_module.yml&title=new+module%3A+TOOL%2FSUBTOOL)
 
 **Create a new PR for `nf-core/modules`**
-- Go to https://github.com/nf-core/modules/compare
+
+- Go to <https://github.com/nf-core/modules/compare>
 - Click `compare across forks`
 - Set base branch to `nf-core/modules:master`
 - Set compare to `sanger-tol/nf-core-modules:<software_tool>`
