@@ -17,7 +17,7 @@ git checkout -b <new_branch>
 
 5. Add your Dockerfile
 
-> Instructions for create dockerfile: 
+> Instructions for create dockerfile: https://docs.docker.com/get-started/
 
 ```
 mkdir -p <software>
