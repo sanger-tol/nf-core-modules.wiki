@@ -7,7 +7,7 @@ The main branch of our repository is called `main`, following the new GitHub con
 
 - The repository is public: everyone has read access,
 - Only Informatics Infrastructure can push to the main branch (and therefore merge pull-requests),
-    - :bulb: This will likely change to a set of vetted Nextflow reviewers,
+  - :bulb: This will likely change to a set of vetted Nextflow reviewers,
 - ToLA and Informatics Infrastructure have write access to the rest of the repository, i.e. all can create branches for new modules.
 
 ### Contributing
@@ -16,10 +16,9 @@ The main branch of our repository is called `main`, following the new GitHub con
 - [Getting Started](https://github.com/sanger-tol/nf-core-modules/wiki/Getting-started) – Initialising your work environment
 - [Merge Requests](https://github.com/sanger-tol/nf-core-modules/wiki/Merge-requests) – Contributing
 
-
 ### Resources
 
-- [Support & Documentation](https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Nextflow+support+and+documentation) – 
+- [Support & Documentation](https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Nextflow+support+and+documentation) – List of materials to learn Nextflow, and where to get help
 
 ### Contact Us
 
