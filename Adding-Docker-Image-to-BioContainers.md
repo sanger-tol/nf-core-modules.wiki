@@ -13,7 +13,7 @@ git clone git@github.com:<username>/containers.git
 ```
 cd containers/
 git checkout -b <new_branch>
-``
+```
 
 5. Add your Dockerfile
 
