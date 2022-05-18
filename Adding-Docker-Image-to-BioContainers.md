@@ -37,6 +37,7 @@ git push
 ```
 
 8. Create a PR to [`BioContainers/containers`](https://github.com/BioContainers/containers)
+
 ℹ️ Make sure to include `Closes #<Issue>`
 
 9. You can message us (ps22) or contact [BioContainers on Gitter](https://gitter.im/biocontainers/Lobby) to get details on merge status
