@@ -10,6 +10,15 @@ The main branch of our repository is called `main`, following the new GitHub con
   - :bulb: This will likely change to a set of vetted Nextflow reviewers,
 - ToLA and Informatics Infrastructure have write access to the rest of the repository, i.e. all can create branches for new modules.
 
+### Docker repositories
+
+Docker images are likely to be found there:
+
+- https://biocontainers.pro/registry
+- https://quay.io/organization/sanger-tol
+- https://github.com/orgs/sanger-tol/packages
+- https://gitlab.internal.sanger.ac.uk/tol-it/software/docker-images/container_registry/
+
 ### Contributing
 
 - [Decision Tree](https://ssg-confluence.internal.sanger.ac.uk/display/TOL/Decision+trees+for+software+and+pipelines) – Overall choices
