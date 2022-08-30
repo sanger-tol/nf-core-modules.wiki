@@ -27,6 +27,9 @@ Then create a new branch for your module, from the freshest master branch:
 
 ```bash
 cd nf-core-modules
+# If pushing to sanger-tol/nf-core-modules
+git checkout -b <software_tool> origin/main
+# If pushing to nf-core/modules
 git checkout -b <software_tool> origin/nf-core_master
 ```
 
