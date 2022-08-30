@@ -1,7 +1,7 @@
 ### Repository organisation
 
 The main branch of our repository is called `main`, following the new GitHub convention, as opposite to `master` in [nf-core/modules](https://github.com/nf-core/modules).
-`main` is kept in sync with master@nf-core/modules thanks to a `git merge` that runs every night. Therefore, you only need to consider this repository for your work, not the nf-core one.
+`main` includes all sanger-tol and nf-core modules, while nf-core_master is kept in sync with master@nf-core/modules thanks to a `git merge` that runs every night. Therefore, you only need to consider this repository for your work, not the nf-core one.
 
 ### Access
 
